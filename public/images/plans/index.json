@@ -1,0 +1,705 @@
+[
+  {
+    "area": 105,
+    "label": "105m² 형 단위세대 평면도",
+    "subtypes": [
+      "PA",
+      "PB"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699423/202206161758001655369880575.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699423/202206161758001655369880561.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699423/202206161758001655369880547.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699423/202206161758001655369880530.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/105/105-plan1.jpg",
+        "size_kb": 6820,
+        "thumb": "/images/plans-thumbs/105/105-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/105/105-plan2.jpg",
+        "size_kb": 6622,
+        "thumb": "/images/plans-thumbs/105/105-plan2.jpg"
+      },
+      {
+        "subtype": "plan3",
+        "path": "/images/plans/105/105-plan3.jpg",
+        "size_kb": 7021,
+        "thumb": "/images/plans-thumbs/105/105-plan3.jpg"
+      },
+      {
+        "subtype": "plan4",
+        "path": "/images/plans/105/105-plan4.jpg",
+        "size_kb": 6718,
+        "thumb": "/images/plans-thumbs/105/105-plan4.jpg"
+      }
+    ]
+  },
+  {
+    "area": 117,
+    "label": "117m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "A-3",
+      "TA"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190263.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190249.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190234.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190220.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190206.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190192.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190178.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699425/202206161819501655371190157.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/117/117-plan1.jpg",
+        "size_kb": 6800,
+        "thumb": "/images/plans-thumbs/117/117-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/117/117-plan2.jpg",
+        "size_kb": 6575,
+        "thumb": "/images/plans-thumbs/117/117-plan2.jpg"
+      },
+      {
+        "subtype": "plan3",
+        "path": "/images/plans/117/117-plan3.jpg",
+        "size_kb": 6661,
+        "thumb": "/images/plans-thumbs/117/117-plan3.jpg"
+      },
+      {
+        "subtype": "plan4",
+        "path": "/images/plans/117/117-plan4.jpg",
+        "size_kb": 6452,
+        "thumb": "/images/plans-thumbs/117/117-plan4.jpg"
+      },
+      {
+        "subtype": "plan5",
+        "path": "/images/plans/117/117-plan5.jpg",
+        "size_kb": 6654,
+        "thumb": "/images/plans-thumbs/117/117-plan5.jpg"
+      },
+      {
+        "subtype": "plan6",
+        "path": "/images/plans/117/117-plan6.jpg",
+        "size_kb": 6457,
+        "thumb": "/images/plans-thumbs/117/117-plan6.jpg"
+      },
+      {
+        "subtype": "plan7",
+        "path": "/images/plans/117/117-plan7.jpg",
+        "size_kb": 6595,
+        "thumb": "/images/plans-thumbs/117/117-plan7.jpg"
+      },
+      {
+        "subtype": "plan8",
+        "path": "/images/plans/117/117-plan8.jpg",
+        "size_kb": 6392,
+        "thumb": "/images/plans-thumbs/117/117-plan8.jpg"
+      }
+    ]
+  },
+  {
+    "area": 120,
+    "label": "120m² 형 단위세대 평면도",
+    "subtypes": [
+      "PA",
+      "PB"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699426/202206161833091655371989719.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699426/202206161833091655371989705.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699426/202206161833091655371989690.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699426/202206161833091655371989672.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/120/120-plan1.jpg",
+        "size_kb": 6969,
+        "thumb": "/images/plans-thumbs/120/120-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/120/120-plan2.jpg",
+        "size_kb": 6682,
+        "thumb": "/images/plans-thumbs/120/120-plan2.jpg"
+      },
+      {
+        "subtype": "plan3",
+        "path": "/images/plans/120/120-plan3.jpg",
+        "size_kb": 7158,
+        "thumb": "/images/plans-thumbs/120/120-plan3.jpg"
+      },
+      {
+        "subtype": "plan4",
+        "path": "/images/plans/120/120-plan4.jpg",
+        "size_kb": 6846,
+        "thumb": "/images/plans-thumbs/120/120-plan4.jpg"
+      }
+    ]
+  },
+  {
+    "area": 126,
+    "label": "126m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "A-3",
+      "A-4"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477106.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477092.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477076.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477061.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477047.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477033.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477019.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699429/202206161857571655373477004.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/126/126-plan1.jpg",
+        "size_kb": 6679,
+        "thumb": "/images/plans-thumbs/126/126-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/126/126-plan2.jpg",
+        "size_kb": 6461,
+        "thumb": "/images/plans-thumbs/126/126-plan2.jpg"
+      },
+      {
+        "subtype": "plan3",
+        "path": "/images/plans/126/126-plan3.jpg",
+        "size_kb": 6753,
+        "thumb": "/images/plans-thumbs/126/126-plan3.jpg"
+      },
+      {
+        "subtype": "plan4",
+        "path": "/images/plans/126/126-plan4.jpg",
+        "size_kb": 6498,
+        "thumb": "/images/plans-thumbs/126/126-plan4.jpg"
+      },
+      {
+        "subtype": "plan5",
+        "path": "/images/plans/126/126-plan5.jpg",
+        "size_kb": 6737,
+        "thumb": "/images/plans-thumbs/126/126-plan5.jpg"
+      },
+      {
+        "subtype": "plan6",
+        "path": "/images/plans/126/126-plan6.jpg",
+        "size_kb": 6470,
+        "thumb": "/images/plans-thumbs/126/126-plan6.jpg"
+      },
+      {
+        "subtype": "plan7",
+        "path": "/images/plans/126/126-plan7.jpg",
+        "size_kb": 6753,
+        "thumb": "/images/plans-thumbs/126/126-plan7.jpg"
+      },
+      {
+        "subtype": "plan8",
+        "path": "/images/plans/126/126-plan8.jpg",
+        "size_kb": 6559,
+        "thumb": "/images/plans-thumbs/126/126-plan8.jpg"
+      }
+    ]
+  },
+  {
+    "area": 132,
+    "label": "132m² 형 단위세대 평면도",
+    "subtypes": [
+      "PA"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699430/202206161904331655373873807.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699430/202206161904331655373873791.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/132/132-plan1.jpg",
+        "size_kb": 7116,
+        "thumb": "/images/plans-thumbs/132/132-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/132/132-plan2.jpg",
+        "size_kb": 7012,
+        "thumb": "/images/plans-thumbs/132/132-plan2.jpg"
+      }
+    ]
+  },
+  {
+    "area": 45,
+    "label": "45m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "B-1",
+      "B-2"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/698907/202206161259431655351983400.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/698907/202206161259431655351983387.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/698907/202206161259431655351983351.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/698907/202206151338481655267928578.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "A-1",
+        "path": "/images/plans/45/45-A-1.jpg",
+        "size_kb": 6476,
+        "thumb": "/images/plans-thumbs/45/45-A-1.jpg"
+      },
+      {
+        "subtype": "A-2",
+        "path": "/images/plans/45/45-A-2.jpg",
+        "size_kb": 5292,
+        "thumb": "/images/plans-thumbs/45/45-A-2.jpg"
+      },
+      {
+        "subtype": "B-1",
+        "path": "/images/plans/45/45-B-1.jpg",
+        "size_kb": 6494,
+        "thumb": "/images/plans-thumbs/45/45-B-1.jpg"
+      },
+      {
+        "subtype": "B-2",
+        "path": "/images/plans/45/45-B-2.jpg",
+        "size_kb": 6468,
+        "thumb": "/images/plans-thumbs/45/45-B-2.jpg"
+      }
+    ]
+  },
+  {
+    "area": 59,
+    "label": "59m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "B-1",
+      "B-2",
+      "B-3",
+      "B-4",
+      "C-1",
+      "C-2",
+      "C-3",
+      "C-4",
+      "D",
+      "TA-1",
+      "TB-1",
+      "TC-2",
+      "TC-3"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529971.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529955.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529939.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529924.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529901.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529886.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529871.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529856.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529840.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529826.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529811.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529796.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529782.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529767.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699170/202206161415291655356529751.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "A-1",
+        "path": "/images/plans/59/59-A-1.jpg",
+        "size_kb": 7239,
+        "thumb": "/images/plans-thumbs/59/59-A-1.jpg"
+      },
+      {
+        "subtype": "A-2",
+        "path": "/images/plans/59/59-A-2.jpg",
+        "size_kb": 7286,
+        "thumb": "/images/plans-thumbs/59/59-A-2.jpg"
+      },
+      {
+        "subtype": "B-1",
+        "path": "/images/plans/59/59-B-1.jpg",
+        "size_kb": 7364,
+        "thumb": "/images/plans-thumbs/59/59-B-1.jpg"
+      },
+      {
+        "subtype": "B-2",
+        "path": "/images/plans/59/59-B-2.jpg",
+        "size_kb": 7357,
+        "thumb": "/images/plans-thumbs/59/59-B-2.jpg"
+      },
+      {
+        "subtype": "B-3",
+        "path": "/images/plans/59/59-B-3.jpg",
+        "size_kb": 7063,
+        "thumb": "/images/plans-thumbs/59/59-B-3.jpg"
+      },
+      {
+        "subtype": "B-4",
+        "path": "/images/plans/59/59-B-4.jpg",
+        "size_kb": 7139,
+        "thumb": "/images/plans-thumbs/59/59-B-4.jpg"
+      },
+      {
+        "subtype": "C-1",
+        "path": "/images/plans/59/59-C-1.jpg",
+        "size_kb": 7164,
+        "thumb": "/images/plans-thumbs/59/59-C-1.jpg"
+      },
+      {
+        "subtype": "C-2",
+        "path": "/images/plans/59/59-C-2.jpg",
+        "size_kb": 7185,
+        "thumb": "/images/plans-thumbs/59/59-C-2.jpg"
+      },
+      {
+        "subtype": "C-3",
+        "path": "/images/plans/59/59-C-3.jpg",
+        "size_kb": 7083,
+        "thumb": "/images/plans-thumbs/59/59-C-3.jpg"
+      },
+      {
+        "subtype": "C-4",
+        "path": "/images/plans/59/59-C-4.jpg",
+        "size_kb": 7083,
+        "thumb": "/images/plans-thumbs/59/59-C-4.jpg"
+      },
+      {
+        "subtype": "D",
+        "path": "/images/plans/59/59-D.jpg",
+        "size_kb": 7057,
+        "thumb": "/images/plans-thumbs/59/59-D.jpg"
+      },
+      {
+        "subtype": "TA-1",
+        "path": "/images/plans/59/59-TA-1.jpg",
+        "size_kb": 7132,
+        "thumb": "/images/plans-thumbs/59/59-TA-1.jpg"
+      },
+      {
+        "subtype": "TB-1",
+        "path": "/images/plans/59/59-TB-1.jpg",
+        "size_kb": 7085,
+        "thumb": "/images/plans-thumbs/59/59-TB-1.jpg"
+      },
+      {
+        "subtype": "TC-2",
+        "path": "/images/plans/59/59-TC-2.jpg",
+        "size_kb": 7050,
+        "thumb": "/images/plans-thumbs/59/59-TC-2.jpg"
+      },
+      {
+        "subtype": "TC-3",
+        "path": "/images/plans/59/59-TC-3.jpg",
+        "size_kb": 7049,
+        "thumb": "/images/plans-thumbs/59/59-TC-3.jpg"
+      }
+    ]
+  },
+  {
+    "area": 65,
+    "label": "65m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699305/202206161421091655356869029.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699305/202206161421091655356869010.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "A-1",
+        "path": "/images/plans/65/65-A-1.jpg",
+        "size_kb": 7090,
+        "thumb": "/images/plans-thumbs/65/65-A-1.jpg"
+      },
+      {
+        "subtype": "A-2",
+        "path": "/images/plans/65/65-A-2.jpg",
+        "size_kb": 7135,
+        "thumb": "/images/plans-thumbs/65/65-A-2.jpg"
+      }
+    ]
+  },
+  {
+    "area": 70,
+    "label": "70m² 형 단위세대 평면도",
+    "subtypes": [
+      "TA",
+      "TC"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699307/202206161425021655357102351.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699307/202206161425021655357102334.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "TA",
+        "path": "/images/plans/70/70-TA.jpg",
+        "size_kb": 7164,
+        "thumb": "/images/plans-thumbs/70/70-TA.jpg"
+      },
+      {
+        "subtype": "TC",
+        "path": "/images/plans/70/70-TC.jpg",
+        "size_kb": 7302,
+        "thumb": "/images/plans-thumbs/70/70-TC.jpg"
+      }
+    ]
+  },
+  {
+    "area": 75,
+    "label": "75m² 형 단위세대 평면도",
+    "subtypes": [
+      "PA",
+      "PB",
+      "PC",
+      "PD"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935717.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935702.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935356.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935341.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935324.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935310.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935296.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699321/202206161438551655357935280.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "plan1",
+        "path": "/images/plans/75/75-plan1.jpg",
+        "size_kb": 6533,
+        "thumb": "/images/plans-thumbs/75/75-plan1.jpg"
+      },
+      {
+        "subtype": "plan2",
+        "path": "/images/plans/75/75-plan2.jpg",
+        "size_kb": 6392,
+        "thumb": "/images/plans-thumbs/75/75-plan2.jpg"
+      },
+      {
+        "subtype": "plan3",
+        "path": "/images/plans/75/75-plan3.jpg",
+        "size_kb": 6577,
+        "thumb": "/images/plans-thumbs/75/75-plan3.jpg"
+      },
+      {
+        "subtype": "plan4",
+        "path": "/images/plans/75/75-plan4.jpg",
+        "size_kb": 6428,
+        "thumb": "/images/plans-thumbs/75/75-plan4.jpg"
+      },
+      {
+        "subtype": "plan5",
+        "path": "/images/plans/75/75-plan5.jpg",
+        "size_kb": 6426,
+        "thumb": "/images/plans-thumbs/75/75-plan5.jpg"
+      },
+      {
+        "subtype": "plan6",
+        "path": "/images/plans/75/75-plan6.jpg",
+        "size_kb": 6314,
+        "thumb": "/images/plans-thumbs/75/75-plan6.jpg"
+      },
+      {
+        "subtype": "plan7",
+        "path": "/images/plans/75/75-plan7.jpg",
+        "size_kb": 6324,
+        "thumb": "/images/plans-thumbs/75/75-plan7.jpg"
+      },
+      {
+        "subtype": "plan8",
+        "path": "/images/plans/75/75-plan8.jpg",
+        "size_kb": 6111,
+        "thumb": "/images/plans-thumbs/75/75-plan8.jpg"
+      }
+    ]
+  },
+  {
+    "area": 84,
+    "label": "84m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "A-3",
+      "B",
+      "C",
+      "D",
+      "E-1",
+      "E-2",
+      "F-1",
+      "F-2",
+      "G",
+      "TA",
+      "TF"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990624.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990608.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990592.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990576.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990558.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990541.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990520.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990500.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990484.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990468.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990451.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990435.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699340/202206161513101655359990414.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "A-1",
+        "path": "/images/plans/84/84-A-1.jpg",
+        "size_kb": 7646,
+        "thumb": "/images/plans-thumbs/84/84-A-1.jpg"
+      },
+      {
+        "subtype": "A-2",
+        "path": "/images/plans/84/84-A-2.jpg",
+        "size_kb": 7887,
+        "thumb": "/images/plans-thumbs/84/84-A-2.jpg"
+      },
+      {
+        "subtype": "A-3",
+        "path": "/images/plans/84/84-A-3.jpg",
+        "size_kb": 7433,
+        "thumb": "/images/plans-thumbs/84/84-A-3.jpg"
+      },
+      {
+        "subtype": "B",
+        "path": "/images/plans/84/84-B.jpg",
+        "size_kb": 7551,
+        "thumb": "/images/plans-thumbs/84/84-B.jpg"
+      },
+      {
+        "subtype": "C",
+        "path": "/images/plans/84/84-C.jpg",
+        "size_kb": 7546,
+        "thumb": "/images/plans-thumbs/84/84-C.jpg"
+      },
+      {
+        "subtype": "D",
+        "path": "/images/plans/84/84-D.jpg",
+        "size_kb": 7764,
+        "thumb": "/images/plans-thumbs/84/84-D.jpg"
+      },
+      {
+        "subtype": "E-1",
+        "path": "/images/plans/84/84-E-1.jpg",
+        "size_kb": 7653,
+        "thumb": "/images/plans-thumbs/84/84-E-1.jpg"
+      },
+      {
+        "subtype": "E-2",
+        "path": "/images/plans/84/84-E-2.jpg",
+        "size_kb": 7541,
+        "thumb": "/images/plans-thumbs/84/84-E-2.jpg"
+      },
+      {
+        "subtype": "F-1",
+        "path": "/images/plans/84/84-F-1.jpg",
+        "size_kb": 7705,
+        "thumb": "/images/plans-thumbs/84/84-F-1.jpg"
+      },
+      {
+        "subtype": "F-2",
+        "path": "/images/plans/84/84-F-2.jpg",
+        "size_kb": 7382,
+        "thumb": "/images/plans-thumbs/84/84-F-2.jpg"
+      },
+      {
+        "subtype": "G",
+        "path": "/images/plans/84/84-G.jpg",
+        "size_kb": 7671,
+        "thumb": "/images/plans-thumbs/84/84-G.jpg"
+      },
+      {
+        "subtype": "TA",
+        "path": "/images/plans/84/84-TA.jpg",
+        "size_kb": 7701,
+        "thumb": "/images/plans-thumbs/84/84-TA.jpg"
+      },
+      {
+        "subtype": "TF",
+        "path": "/images/plans/84/84-TF.jpg",
+        "size_kb": 7581,
+        "thumb": "/images/plans-thumbs/84/84-TF.jpg"
+      }
+    ]
+  },
+  {
+    "area": 91,
+    "label": "91m² 형 단위세대 평면도",
+    "subtypes": [
+      "A-1",
+      "A-2",
+      "A-3",
+      "A-4",
+      "TA"
+    ],
+    "imgs": [
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699422/202206161747121655369232138.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699422/202206161747121655369232123.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699422/202206161747121655369232108.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699422/202206161747121655369232093.jpg",
+      "/servlet/image?url=/opendata/real/11500-900000668/205/699422/202206161747121655369232064.jpg"
+    ],
+    "local_imgs": [
+      {
+        "subtype": "A-1",
+        "path": "/images/plans/91/91-A-1.jpg",
+        "size_kb": 7985,
+        "thumb": "/images/plans-thumbs/91/91-A-1.jpg"
+      },
+      {
+        "subtype": "A-2",
+        "path": "/images/plans/91/91-A-2.jpg",
+        "size_kb": 7644,
+        "thumb": "/images/plans-thumbs/91/91-A-2.jpg"
+      },
+      {
+        "subtype": "A-3",
+        "path": "/images/plans/91/91-A-3.jpg",
+        "size_kb": 7765,
+        "thumb": "/images/plans-thumbs/91/91-A-3.jpg"
+      },
+      {
+        "subtype": "A-4",
+        "path": "/images/plans/91/91-A-4.jpg",
+        "size_kb": 7725,
+        "thumb": "/images/plans-thumbs/91/91-A-4.jpg"
+      },
+      {
+        "subtype": "TA",
+        "path": "/images/plans/91/91-TA.jpg",
+        "size_kb": 7782,
+        "thumb": "/images/plans-thumbs/91/91-TA.jpg"
+      }
+    ]
+  }
+]

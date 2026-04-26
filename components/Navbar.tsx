@@ -7,8 +7,11 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navItems = [
   { href: "/", label: "홈" },
-  { href: "/notice", label: "공지사항" },
-  { href: "/qna", label: "질의응답" },
+  { href: "/project", label: "단지 소개" },
+  { href: "/gallery", label: "도면 갤러리" },
+  { href: "/progress", label: "사업 진행" },
+  { href: "/notice", label: "사업 소식" },
+  { href: "/board", label: "문의 게시판" },
 ];
 
 export default function Navbar() {
@@ -32,9 +35,21 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="flex flex-col leading-tight">
-          <span className="text-xs text-gold font-semibold tracking-widest uppercase">마곡자이</span>
-          <span className="text-base font-bold text-gray-900">더 블라썸</span>
+        <Link href="/" className="flex flex-col leading-tight group">
+          <span
+            className={`text-xs font-semibold tracking-widest uppercase transition-colors duration-300 ${
+              scrolled ? "text-gold" : "text-gold drop-shadow-[0_1px_4px_rgba(0,0,0,0.6)]"
+            }`}
+          >
+            마곡자이
+          </span>
+          <span
+            className={`text-base font-bold transition-colors duration-300 ${
+              scrolled ? "text-gray-900" : "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)]"
+            }`}
+          >
+            더 블라썸
+          </span>
         </Link>
 
         {/* Desktop Nav */}
@@ -45,15 +60,19 @@ export default function Navbar() {
               href={item.href}
               className={`text-sm font-medium transition-colors duration-200 ${
                 pathname === item.href
-                  ? "text-primary"
-                  : "text-gray-600 hover:text-gray-900"
+                  ? scrolled
+                    ? "text-primary"
+                    : "text-gold drop-shadow-[0_1px_4px_rgba(0,0,0,0.6)]"
+                  : scrolled
+                    ? "text-gray-600 hover:text-gray-900"
+                    : "text-white/90 hover:text-white drop-shadow-[0_1px_4px_rgba(0,0,0,0.6)]"
               }`}
             >
               {item.label}
             </Link>
           ))}
           <Link
-            href="/qna"
+            href="/board"
             className="ml-4 px-5 py-2.5 bg-primary text-white text-sm font-semibold rounded-xl hover:bg-blue-600 transition-colors duration-200"
           >
             문의하기
@@ -62,7 +81,9 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100"
+          className={`md:hidden p-2 rounded-lg transition-colors ${
+            scrolled ? "text-gray-600 hover:bg-gray-100" : "text-white hover:bg-white/10"
+          }`}
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="메뉴 열기"
         >

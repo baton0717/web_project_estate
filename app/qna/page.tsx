@@ -15,123 +15,135 @@ interface QnA {
 const qnaData: QnA[] = [
   {
     id: 1,
-    category: "주차",
-    question: "세대당 주차 대수가 몇 대인가요? 두 대 이상 등록이 가능한가요?",
-    answer: `세대당 기본 1대의 주차 공간이 배정됩니다. 2대 이상의 경우 여유 주차 공간 현황에 따라 추가 배정이 가능합니다.
+    category: "단지정보",
+    question: "마곡자이 더 블라썸은 어떤 단지인가요?",
+    answer: `'마곡자이 더 블라썸'은 서울특별시 강서구 공항동 18번지 일원의 방화뉴타운 방화5구역 재건축정비사업으로 지어지는 신축 아파트입니다.
 
-■ 추가 주차 신청 방법
-- 관리사무소 방문 신청
-- 추가 주차비: 월 50,000원
+■ 기본 정보
+- 단지명 : 마곡자이 더 블라썸 (Magok Xi The Blossom)
+- 브랜드 : 자이(Xi)
+- 시공사 : GS건설
+- 위치   : 서울특별시 강서구 공항동 18번지 일원
 
-■ 방문차량 주차
-- 방문차량은 사전 등록 후 최대 24시간 무료 주차 가능
-- 아파트 앱 또는 동 출입구 등록기 이용
+■ 단지 규모
+- 총 세대수 : 1,657세대
+- 동    수 : 28개동
+- 층    수 : 지하 3층 ~ 지상 15층
+- 주  차 : 세대당 1.6대 수준
 
-자세한 내용은 관리사무소(02-1234-5678)로 문의해 주세요.`,
-    date: "2024-11-10",
+중저층 위주의 매스 구성으로 마곡·방화 지역의 스카이라인과 조화를 이루는 것이 특징입니다.`,
+    date: "2025-09-01",
     answered: true,
   },
   {
     id: 2,
-    category: "관리비",
-    question: "관리비 평균 금액이 어느 정도인지 궁금합니다. 84타입 기준으로 알려주세요.",
-    answer: `84타입(전용면적 84㎡) 기준 평균 관리비 안내드립니다.
+    category: "사업일정",
+    question: "착공과 입주는 언제쯤으로 예정되어 있나요?",
+    answer: `본 사업은 현재 '이주' 단계가 진행 중이며(자진 이주 종료 후 잔여 4세대 명도소송 진행), 착공·입주 일정은 다음과 같이 안내드립니다.
 
-■ 관리비 구성 (겨울철 기준)
-- 일반관리비: 약 120,000원
-- 청소비: 약 25,000원
-- 경비비: 약 45,000원
-- 승강기 유지비: 약 15,000원
-- 난방비: 약 80,000~150,000원 (사용량에 따라 상이)
-- 급탕비: 약 30,000~60,000원
-- 수선유지비: 약 20,000원
+■ 현재 공개된 계획 (변경 가능)
+- 2025.06.23 : 자진 이주 기간 종료
+- 진행중      : 잔여 4세대(주유소 1곳 포함) 명도소송
+- 2026년 상반기 : 부분철거 개시(예정), 해체계획서 인/허가 및 대안설계·통합심의
+- 2026년 하반기 : 사업시행계획(변경)인가 총회
+- 2027년 상반기 : 착공
+- 2027년 하반기 : 조합원 동·호수 추첨 및 일반분양
+- 2030년 상반기 : 준공 및 입주
 
-■ 예상 총액
-- 여름철: 약 28만~35만원
-- 겨울철: 약 38만~55만원
-
-실제 관리비는 세대별 사용량에 따라 다를 수 있습니다.`,
-    date: "2024-11-15",
+※ 일반분양 및 입주 시기는 정비사업 진행 경과, 인허가 일정, 착공 이후의 공정 등에 따라 변동될 수 있습니다.
+  공식 일정은 조합 공지 및 본 사이트 '사업 소식' 페이지를 통해 안내드립니다.`,
+    date: "2025-09-05",
     answered: true,
   },
   {
     id: 3,
-    category: "입주",
-    question: "이삿짐 반입 시 엘리베이터 예약은 어떻게 하나요? 주말에도 가능한가요?",
-    answer: `이삿짐 반입을 위한 엘리베이터 예약 안내드립니다.
+    category: "시공사",
+    question: "시공사와 브랜드는 어디인가요? 다른 자이 단지와의 차이는 무엇인가요?",
+    answer: `■ 시공사 · 브랜드
+- 시공사 : GS건설 주식회사
+- 브랜드 : 자이(Xi)
 
-■ 예약 방법
-- 관리사무소 전화 예약: 02-1234-5678
-- 아파트 앱 '마곡자이 블라썸'에서 온라인 예약 가능
+■ 단지 특화 포인트
+- 단지 내 스카이워크 브릿지 설치 예정
+- 스카이커뮤니티 등 상부층 특화 공간 계획
+- 방화뉴타운 중에서도 마곡지구와 가장 가까운 입지
 
-■ 예약 가능 시간
-- 평일: 오전 9시 ~ 오후 6시 (마지막 예약 오후 4시)
-- 주말/공휴일: 예약 불가 (입주지정 기간 내에만 가능)
-
-■ 이용 규칙
-- 1회 예약 시간: 최대 2시간
-- 엘리베이터 보양재 설치 후 이용 가능 (관리사무소 제공)
-- 대형 가구/가전은 반드시 전문 이사업체 이용 권장
-
-예약 문의: 02-1234-5678 (평일 9시~18시)`,
-    date: "2024-11-20",
+일반 자이 브랜드의 품질 기준에 더해, '더 블라썸'이라는 서브브랜드명에 걸맞은 상품 특화가 적용될 예정입니다.
+세부 마감·특화 사양은 최종 설계 및 분양 시점에 구체화됩니다.`,
+    date: "2025-09-10",
     answered: true,
   },
   {
     id: 4,
-    category: "시설",
-    question: "수영장과 피트니스센터 이용 시 별도 비용이 발생하나요?",
-    answer: `커뮤니티 시설 이용 요금 안내드립니다.
+    category: "입지",
+    question: "교통·생활 인프라는 어떤가요?",
+    answer: `■ 교통
+- 도시철도 9호선 신방화역 인근
+- 9호선 급행으로 여의도·강남 방향 접근 용이
+- 김포공항(국제·국내선)까지 가까운 거리
+- 올림픽대로·공항대로 등 간선도로 이용 편리
 
-■ 수영장
-- 입주민: 무료 (월 정기권 발급, 관리사무소 신청)
-- 비입주민: 이용 불가
+■ 생활권
+- 방화뉴타운 내부 신축 인프라 공유
+- 마곡지구(업무·상업·문화) 생활권 확장 효과
+- 강서구청, 강서구 내 문화·체육 시설 접근 양호
 
-■ 피트니스센터
-- 입주민: 완전 무료
-- 24시간 이용 가능 (키패드 등록 후)
+■ 주변 개발 호재
+- 바로 인접한 방화6구역 '래미안 엘 라비네' 재건축
+- 두 단지 완공 시 기존 마곡지구 생활권이 확장되는 효과가 기대됨
 
-■ 유료 시설
-- 스크린 골프: 1시간 5,000원
-- 사우나: 1회 3,000원
-- 게스트하우스: 1박 50,000원
-
-수영장 이용권 신청은 관리사무소에 방문하셔서 신분증과 입주민 확인서류 지참 후 발급받으실 수 있습니다.`,
-    date: "2024-11-28",
+※ 본 답변은 공개된 지역·사업 정보를 바탕으로 작성되었으며,
+  교통·인프라 여건은 입주 시점에 변동될 수 있습니다.`,
+    date: "2025-09-12",
     answered: true,
   },
   {
     id: 5,
-    category: "생활",
-    question: "반려동물을 키우고 있는데 단지 내 규정이 있나요?",
-    answer: `반려동물 관련 단지 규정 안내드립니다.
+    category: "특화시설",
+    question: "스카이워크 브릿지와 스카이커뮤니티는 어떤 공간인가요?",
+    answer: `'마곡자이 더 블라썸'의 대표적인 특화 시설로 언급되는 두 가지입니다.
 
-■ 등록 절차
-- 관리사무소에 반려동물 등록 필수
-- 지자체 동물등록증 사본 제출
+■ 스카이워크 브릿지
+- 동과 동 사이 상부층을 잇는 연결 브릿지
+- 단지 내부를 내려다보며 이동할 수 있는 하늘길 개념
+- 기상 영향 없이 입주민 커뮤니티 시설 접근성 향상
 
-■ 이용 규칙
-- 공용 공간(엘리베이터, 복도) 이동 시 반드시 목줄/이동장 사용
-- 전용 애견 놀이터 이용 (B1층 별도 공간 마련)
-- 배변봉투 단지 내 비치 (무료 제공)
-- 엘리베이터 내 반려동물 전용 층(B1) 이용 권장
+■ 스카이커뮤니티
+- 단지 상부층에 조성되는 전망형 커뮤니티 공간
+- 라운지·휴게·모임 공간 등 고층 뷰를 활용한 시설
+- 입주민 전용 프리미엄 공용 공간으로 계획
 
-■ 금지 사항
-- 공용 녹지 내 배변 행위
-- 목줄 없이 방치
-- 과도한 소음 발생
+세부 도면, 배치, 운영 방식 등은 최종 설계 및 준공 시점에 확정 안내될 예정입니다.`,
+    date: "2025-09-15",
+    answered: true,
+  },
+  {
+    id: 6,
+    category: "분양",
+    question: "일반분양이나 조합원 모집 관련해서 문의하려면 어디로 연락해야 하나요?",
+    answer: `일반분양 공고 및 조합원 관련 사항은 공식 조합(방화5구역 주택재건축정비사업조합)에서 주관합니다.
 
-더 자세한 사항은 입주민 생활 규칙집을 참고해 주세요.`,
-    date: "2024-12-02",
+■ 안내 원칙
+- 일반분양 시기·물량·평형은 조합과 시공사가 별도 공지
+- 조합원 총회 및 관리처분 관련 내용은 조합 내부 공지 우선
+- 허위 분양 정보·중개 문자에 주의 필요
+
+■ 본 사이트 이용 방법
+1) 사업 소식 페이지에서 최신 공지 확인
+2) 아래 문의 폼을 통해 질문 남기기
+3) 조합 공식 창구 안내가 정리되는 대로 연락처를 업데이트합니다.
+
+궁금하신 사항은 아래 문의 폼에 상세히 남겨주시면, 확인 후 답변드리겠습니다.`,
+    date: "2025-09-18",
     answered: true,
   },
 ];
 
-const categories = ["전체", "주차", "관리비", "입주", "시설", "생활"];
+const categories = ["전체", "단지정보", "사업일정", "시공사", "입지", "특화시설", "분양"];
 
 interface FormData {
   name: string;
-  unit: string;
+  relation: string;
   category: string;
   question: string;
   contact: string;
@@ -142,8 +154,8 @@ export default function QnaPage() {
   const [activeCategory, setActiveCategory] = useState("전체");
   const [form, setForm] = useState<FormData>({
     name: "",
-    unit: "",
-    category: "주차",
+    relation: "관심고객",
+    category: "단지정보",
     question: "",
     contact: "",
   });
@@ -158,7 +170,7 @@ export default function QnaPage() {
     setSubmitted(true);
     setTimeout(() => {
       setSubmitted(false);
-      setForm({ name: "", unit: "", category: "주차", question: "", contact: "" });
+      setForm({ name: "", relation: "관심고객", category: "단지정보", question: "", contact: "" });
     }, 3000);
   };
 
@@ -180,7 +192,7 @@ export default function QnaPage() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-5xl font-bold"
           >
-            질의응답
+            자주 묻는 질문 · 문의
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -188,7 +200,7 @@ export default function QnaPage() {
             transition={{ delay: 0.2 }}
             className="text-gray-400 mt-4 text-lg"
           >
-            입주민 여러분의 궁금증을 해결해 드립니다
+            마곡자이 더 블라썸과 방화5구역 재건축 사업에 대해 궁금한 점을 모았습니다
           </motion.p>
         </div>
       </div>
@@ -284,7 +296,7 @@ export default function QnaPage() {
         >
           <h2 className="text-2xl font-bold text-gray-900 mb-2">직접 문의하기</h2>
           <p className="text-gray-500 text-sm mb-8">
-            원하시는 답변을 찾지 못하셨나요? 직접 질문을 남겨주시면 담당자가 답변드립니다.
+            원하시는 답변을 찾지 못하셨다면 아래 폼을 통해 문의를 남겨주세요. 확인 후 답변드리겠습니다.
           </p>
 
           <AnimatePresence mode="wait">
@@ -299,7 +311,7 @@ export default function QnaPage() {
                 <div className="text-5xl mb-4">✅</div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">문의가 접수되었습니다</h3>
                 <p className="text-gray-500 text-sm">
-                  영업일 기준 2일 이내로 답변드리겠습니다.
+                  확인 후 빠르게 답변드리겠습니다. 감사합니다.
                 </p>
               </motion.div>
             ) : (
@@ -326,16 +338,17 @@ export default function QnaPage() {
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-2">
-                      동/호수 <span className="text-red-500">*</span>
+                      문의자 구분 <span className="text-red-500">*</span>
                     </label>
-                    <input
-                      type="text"
-                      required
-                      value={form.unit}
-                      onChange={(e) => setForm({ ...form, unit: e.target.value })}
-                      placeholder="101동 1001호"
+                    <select
+                      value={form.relation}
+                      onChange={(e) => setForm({ ...form, relation: e.target.value })}
                       className="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
-                    />
+                    >
+                      {["관심고객", "조합원", "지역주민", "언론·매체", "기타"].map((c) => (
+                        <option key={c} value={c}>{c}</option>
+                      ))}
+                    </select>
                   </div>
                 </div>
 
@@ -349,7 +362,7 @@ export default function QnaPage() {
                       onChange={(e) => setForm({ ...form, category: e.target.value })}
                       className="w-full px-4 py-3 bg-white rounded-xl border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
                     >
-                      {["주차", "관리비", "입주", "시설", "생활", "기타"].map((c) => (
+                      {["단지정보", "사업일정", "시공사", "입지", "특화시설", "분양", "기타"].map((c) => (
                         <option key={c} value={c}>{c}</option>
                       ))}
                     </select>
